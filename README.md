@@ -1,5 +1,7 @@
 # Deep Learning for Poroelasticity
 
+> This repository preserves the original implementation from the undergraduate thesis. See the [consolidated Biot project](https://github.com/gustavoddoki/poroelasticity-pi-deeponet) for the hybrid PI-MIONet and reproducible Gauss-Seidel benchmarks.
+
 Codes to solve the Poroelasticity problem (Biot's Consolidation Theory) with Artificial Neural Networks.
 
 ## Mathematical Model
